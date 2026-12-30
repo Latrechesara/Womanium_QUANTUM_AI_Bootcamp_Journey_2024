@@ -203,7 +203,12 @@ This was one of the most meaningful parts of my journey because it allowed me to
 ### Project Materials
 
 ## Final Project – Quantum AI for Climate
+During the **Womanium Quantum + AI 2024** program, I collaborated on a team project for the industry 
+challenge phase and presented our work at Demo Day alongside competing finalist teams. Our project was 
+recognized by the **US Naval Nuclear Laboratory** with the **Best Technical Merit** award—a milestone that helped bridge theoretical foundations with applied, team-based problem solving.
 
+- 🎥 [Demo Day Presentation & Award Ceremony (YouTube)](https://www.youtube.com/watch?v=UOsoAQIjyio&list=PL_wGNAk5B0pXq98BJBKsbNH2Qjp1lk8dG&index=51)
+  
 - 📄 [Project Report](https://github.com/Latrechesara/Womanium_QUANTUM_AI_Bootcamp_Journey_2024/tree/main/Quantum-AI-for-Climate/docs)
 
 - 🎤 [Presentation Slides](https://github.com/Latrechesara/Womanium_QUANTUM_AI_Bootcamp_Journey_2024/tree/main/Quantum-AI-for-Climate/docs)
