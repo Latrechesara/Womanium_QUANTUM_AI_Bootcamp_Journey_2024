@@ -218,6 +218,9 @@ recognized by the **US Naval Nuclear Laboratory** with the **Best Technical Meri
 
 
 - 🏆 [Award / Recognition]
+
+<img width="1112" height="856" alt="ai_for_climate" src="https://github.com/user-attachments/assets/8d044b0d-7fbd-40b7-91d8-06c55faa1245" />
+
   
 <img width="2048" height="1024" alt="womanium_qai" src="https://github.com/user-attachments/assets/2dc5c8c6-23ae-42b1-a8ab-fcae1e2b63c5" />
 
