@@ -198,14 +198,7 @@ Our project was recognized by the **US Naval Nuclear Laboratory** with the award
 
 ### **Best Technical Merit**
 
-This was one of the most meaningful parts of my journey because it allowed me to move from learning concepts to applying them in a collaborative technical setting.
-
-### Project Materials
-
-## Final Project – Quantum AI for Climate
-During the **Womanium Quantum + AI 2024** program, I collaborated on a team project for the industry 
-challenge phase and presented our work at Demo Day alongside competing finalist teams. Our project was 
-recognized by the **US Naval Nuclear Laboratory** with the **Best Technical Merit** award—a milestone that helped bridge theoretical foundations with applied, team-based problem solving.
+This was one of the most meaningful parts of my journey because it allowed me to move from learning concepts to applying them in a collaborative technical 
 
 - 🎥 [Demo Day Presentation & Award Ceremony (YouTube)](https://www.youtube.com/watch?v=UOsoAQIjyio&list=PL_wGNAk5B0pXq98BJBKsbNH2Qjp1lk8dG&index=51)
   
